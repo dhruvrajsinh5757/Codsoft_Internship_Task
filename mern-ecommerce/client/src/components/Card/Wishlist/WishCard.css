@@ -1,0 +1,77 @@
+.wishcard {
+    width: 100%;
+    min-height: 100px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    background-color: var(--surface-strong);
+    margin: 0;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    gap: 12px;
+    transition: box-shadow 0.2s ease;
+}
+
+.wishcard:hover {
+    box-shadow: var(--shadow);
+}
+
+.wish__item__image {
+    width: 90px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wish__image {
+    width: 70%;
+    height: auto;
+    border-radius: var(--radius-sm);
+}
+
+.wish__item__name {
+    width: 140px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    color: var(--text);
+    font-size: 0.92rem;
+}
+
+.wish__item__price {
+    width: 60px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.add__to__cart {
+    width: auto;
+    height: 100%;
+}
+
+.wish__remove__item__icon {
+    width: 40px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--muted);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.wish__remove__item__icon:hover {
+    color: var(--accent);
+}

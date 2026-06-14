@@ -1,0 +1,117 @@
+.product__card__card {
+    height: 440px;
+    width: 270px;
+    margin: 10px;
+    box-shadow: var(--shadow);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product__card__card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.product__card {
+    height: 100%;
+    width: 100%;
+}
+
+.product__image {
+    height: 72%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: var(--surface-strong);
+    transition: 0.4s ease;
+}
+
+.product__image > img {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    border-top-left-radius: var(--radius-md);
+    border-top-right-radius: var(--radius-md);
+}
+
+.product__card__card:hover .product__image > img {
+    transform: scale(1.05);
+}
+
+.product__card__detail {
+    height: 28%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: var(--surface);
+    color: var(--text);
+    padding: 8px 12px 12px;
+    gap: 2px;
+}
+
+.product__name {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.product__name a {
+    color: var(--text);
+    text-align: center;
+}
+
+.product__description {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.82rem;
+    text-align: center;
+    color: var(--muted);
+}
+
+.product__price {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.product__card__action {
+    width: 100%;
+    height: 40px;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 0 8px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.product__card__card:hover .product__card__action {
+    opacity: 1;
+}
+
+.product__card__action svg {
+    color: var(--text);
+}

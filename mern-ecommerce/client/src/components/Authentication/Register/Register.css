@@ -1,0 +1,17 @@
+.register__auth__container {
+    height: auto;
+    min-height: 75vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register__auth {
+    height: 100%;
+    width: 100%;
+    padding: 48px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

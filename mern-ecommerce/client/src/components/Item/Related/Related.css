@@ -1,0 +1,67 @@
+.related__products__container {
+    height: auto;
+    width: 100%;
+    margin: 20px auto 48px;
+}
+
+.related__products {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.related__header__container {
+    height: auto;
+    min-height: 120px;
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.related__header {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.related__header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text);
+}
+
+.related__header__line {
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+    align-self: center;
+    border-radius: var(--radius-pill);
+}
+
+.related__card__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.related__product__card {
+    height: auto;
+    width: min(1200px, 95%);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}

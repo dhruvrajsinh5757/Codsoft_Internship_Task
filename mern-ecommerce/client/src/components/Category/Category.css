@@ -1,0 +1,111 @@
+.category__container {
+    height: auto;
+    width: 100%;
+    margin: 10px auto;
+    color: var(--text);
+    padding-bottom: 48px;
+}
+
+.category {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.category__header__container {
+    height: auto;
+    min-height: 160px;
+    width: min(1200px, 92%);
+    margin: 32px auto 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.category__header__big {
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.category__header {
+    align-self: flex-start;
+}
+
+.category__header h2 {
+    margin: 0;
+    font-size: 2.4rem;
+    color: var(--text);
+}
+
+.category__header__line {
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+    align-self: flex-start;
+    border-radius: var(--radius-pill);
+}
+
+.category__sort {
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-self: flex-end;
+}
+
+.category__card__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.category__product__card {
+    height: auto;
+    width: min(1200px, 95%);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.show__more__action {
+    width: 100%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.show__more__button {
+    width: 200px;
+    height: 48px;
+    border-radius: var(--radius-pill);
+    font-size: 0.88rem;
+    background-color: var(--accent);
+    border: none;
+    font-weight: 700;
+    color: var(--accent-contrast);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    box-shadow: var(--shadow);
+}
+
+.show__more__button:hover {
+    background-color: var(--accent-hover);
+}

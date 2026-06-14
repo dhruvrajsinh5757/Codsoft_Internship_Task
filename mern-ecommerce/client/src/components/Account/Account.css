@@ -1,0 +1,46 @@
+.user__account__container {
+    height: auto;
+    min-height: 75vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 48px;
+}
+
+.account__container {
+    height: 100%;
+    width: min(1100px, 100%);
+    padding: 40px 24px;
+}
+
+.account__header {
+    width: 100%;
+    height: auto;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.account__header h1 {
+    width: 100%;
+    height: auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text);
+}
+
+.account__page__detail {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap-reverse;
+    align-items: flex-start;
+    gap: 32px;
+}

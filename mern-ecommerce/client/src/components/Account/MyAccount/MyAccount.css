@@ -1,0 +1,92 @@
+.order__history__container {
+    height: auto;
+    min-height: 200px;
+    width: 65%;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-self: flex-start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.order__history {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.order__history__header {
+    width: 100%;
+    height: auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--text);
+}
+
+.order__history__detail {
+    width: 100%;
+    height: auto;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.account__details__container {
+    width: 30%;
+    min-width: 260px;
+    height: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.account__details__header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 780px) {
+    .order__history__container {
+        width: 100%;
+    }
+
+    .account__details__container {
+        width: 100%;
+    }
+
+    .account__details__header {
+        flex-direction: column;
+        height: auto;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+.details__header {
+    width: auto;
+    height: auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.logout__action {
+    width: auto;
+    height: auto;
+}

@@ -1,0 +1,103 @@
+.related__product__card__container {
+    height: 340px;
+    width: 260px;
+    margin: 10px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--surface);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.related__product__card__container:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.related__product__card__inner {
+    height: 100%;
+    width: 100%;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.related__product__card:hover {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.related__product__image {
+    height: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: var(--surface-strong);
+    transition: 0.4s ease;
+}
+
+.related__product__image > img {
+    max-width: 80%;
+    height: auto;
+    transition: transform 0.4s ease;
+}
+
+.related__product__card__container:hover .related__product__image > img {
+    transform: scale(1.05);
+}
+
+.related__product__card__detail {
+    height: 35%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 8px 12px;
+    gap: 2px;
+}
+
+.related__product__name {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.related__product__description {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    text-align: center;
+    color: var(--muted);
+}
+
+.related__product__price {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.related__product__card__action {
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}

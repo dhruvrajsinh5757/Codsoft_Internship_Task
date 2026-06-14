@@ -1,0 +1,107 @@
+.category__card__card {
+    height: 460px;
+    width: 300px;
+    margin: 14px;
+    box-shadow: var(--shadow);
+    position: relative;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--surface);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category__card__card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.category__card {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.category__image {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease;
+    position: absolute;
+}
+
+.category__image > img {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.category__card__card:hover .category__image > img {
+    transform: scale(1.04);
+}
+
+.category__card__detail {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    position: absolute;
+    bottom: 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(26, 24, 20, 0.75));
+    color: #f5f2ed;
+}
+
+.category__name {
+    height: auto;
+    width: 60%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.category__description {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.category__card__action {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: row;
+}
+
+.category__card__action__button {
+    width: 100px;
+    height: 38px;
+    border-radius: var(--radius-pill);
+    font-size: 0.78rem;
+    background-color: var(--accent);
+    border: none;
+    font-weight: 700;
+    color: var(--accent-contrast);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.category__card__action__button:hover {
+    background-color: var(--accent-hover);
+}

@@ -1,0 +1,61 @@
+.featured__products__container {
+    width: 100%;
+    height: auto;
+    min-height: 25rem;
+    margin-top: 20px;
+}
+
+.featured__products {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0 40px;
+    color: var(--text);
+}
+
+.featured__products__header {
+    width: min(1200px, 92%);
+    display: flex;
+    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.featured__items__header__big {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: var(--text);
+    margin: 0;
+}
+
+.featured__header__small {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.featured__products__header__line {
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+    align-self: flex-start;
+    margin-top: 12px;
+    border-radius: var(--radius-pill);
+}
+
+.featured__products__card__container {
+    margin-top: 32px;
+    padding: 0 24px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}

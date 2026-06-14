@@ -1,0 +1,124 @@
+.footer__container {
+    height: auto;
+    width: 100%;
+    background: var(--text);
+    display: flex;
+    flex-direction: column;
+    border-top: none;
+    color: #f5f2ed;
+    margin-top: 60px;
+}
+
+.footer__items__container {
+    height: 100%;
+    width: min(1280px, 100%);
+    margin: 0 auto;
+    padding: 48px 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.footer__help__container,
+.footer__contact__container,
+.footer__social__link__container {
+    width: 280px;
+    min-height: 160px;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer__help__header,
+.footer__contact__header,
+.footer__social__link__header {
+    width: 100%;
+    margin-bottom: 16px;
+    display: flex;
+}
+
+.footer__help__header h1,
+.footer__contact__header h1,
+.footer__social__link__header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #f5f2ed;
+    margin: 0;
+}
+
+.fotter__help__links {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fotter__help__links a {
+    color: rgba(245, 242, 237, 0.7);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.92rem;
+}
+
+.fotter__help__links a:hover {
+    color: var(--gold);
+}
+
+.footer__contacts {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer__contact {
+    width: 100%;
+}
+
+.footer__contacts span {
+    color: rgba(245, 242, 237, 0.7);
+    font-size: 0.92rem;
+}
+
+.footer__social__links {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.social__link {
+    color: rgba(245, 242, 237, 0.85);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social__link:hover {
+    color: var(--gold);
+    transform: translateY(-2px);
+}
+
+.fotter__copyright__container {
+    height: auto;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    color: rgba(245, 242, 237, 0.55);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 18px 24px;
+    font-size: 0.85rem;
+}

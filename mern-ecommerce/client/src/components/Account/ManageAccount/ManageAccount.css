@@ -1,0 +1,175 @@
+.manage__account__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-top: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow);
+}
+
+.edit__account__container {
+    width: 100%;
+    height: auto;
+}
+
+.edit__account {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.edit__account__header {
+    width: 100%;
+    height: auto;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.edit__account__form__container {
+    width: 100%;
+    height: auto;
+}
+
+.edit__account__form {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit__input__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.edit__account__input {
+    height: 44px;
+    width: 100%;
+}
+
+.edit__account__input input {
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0 14px;
+    background: var(--surface-strong);
+    outline: none;
+}
+
+.edit__account__input input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.save__changes__button__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.save__changes__button {
+    height: 44px;
+    width: 100%;
+    max-width: 240px;
+    font-size: 0.88rem;
+    background-color: var(--accent);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-weight: 700;
+    color: var(--accent-contrast);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.save__changes__button:hover {
+    background-color: var(--accent-hover);
+}
+
+.separator__line {
+    margin: 32px 0;
+    height: 1px;
+    width: 100%;
+    background-color: var(--border);
+}
+
+.delete_account__container {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.delete__account {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-self: flex-start;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.delete__account__header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.delete__account__prompt {
+    height: auto;
+    width: 100%;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.delete__account__button__container {
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 8px;
+}
+
+.delete__account__button {
+    height: 44px;
+    width: 180px;
+    font-size: 0.85rem;
+    background-color: transparent;
+    border: 1.5px solid #dc2626;
+    border-radius: var(--radius-pill);
+    font-weight: 700;
+    color: #dc2626;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.delete__account__button:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+}
